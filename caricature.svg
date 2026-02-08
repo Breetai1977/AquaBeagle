@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f4f5f"/>
+      <stop offset="60%" stop-color="#2f3b47"/>
+      <stop offset="100%" stop-color="#222b34"/>
+    </linearGradient>
+    <linearGradient id="rack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a323b"/>
+      <stop offset="100%" stop-color="#1f252c"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2c6dd6"/>
+      <stop offset="100%" stop-color="#1e4d9d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect y="820" width="1024" height="204" fill="#1b2128"/>
+
+  <!-- Server racks -->
+  <g opacity="0.95">
+    <g transform="translate(60 120)">
+      <rect width="180" height="650" rx="10" fill="url(#rack)" stroke="#4a5866" stroke-width="4"/>
+      <rect x="20" y="30" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="70" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="110" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="150" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="190" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="230" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="270" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="310" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="350" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="390" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="430" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="470" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="510" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="550" width="140" height="26" fill="#11161b"/>
+      <circle cx="140" cy="45" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="45" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="45" r="5" fill="#ff5a5a"/>
+      <circle cx="140" cy="205" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="325" r="5" fill="#4cff66"/>
+      <circle cx="100" cy="445" r="5" fill="#ffd24a"/>
+    </g>
+    <g transform="translate(300 140)">
+      <rect width="180" height="640" rx="10" fill="url(#rack)" stroke="#4a5866" stroke-width="4"/>
+      <rect x="20" y="30" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="70" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="110" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="150" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="190" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="230" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="270" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="310" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="350" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="390" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="430" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="470" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="510" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="550" width="140" height="26" fill="#11161b"/>
+      <circle cx="140" cy="85" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="165" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="245" r="5" fill="#4cff66"/>
+      <circle cx="140" cy="325" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="405" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="485" r="5" fill="#ff5a5a"/>
+    </g>
+    <g transform="translate(540 120)">
+      <rect width="180" height="650" rx="10" fill="url(#rack)" stroke="#4a5866" stroke-width="4"/>
+      <rect x="20" y="30" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="70" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="110" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="150" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="190" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="230" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="270" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="310" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="350" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="390" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="430" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="470" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="510" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="550" width="140" height="26" fill="#11161b"/>
+      <circle cx="140" cy="45" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="125" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="205" r="5" fill="#4cff66"/>
+      <circle cx="140" cy="285" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="365" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="445" r="5" fill="#ff5a5a"/>
+    </g>
+    <g transform="translate(780 140)">
+      <rect width="180" height="640" rx="10" fill="url(#rack)" stroke="#4a5866" stroke-width="4"/>
+      <rect x="20" y="30" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="70" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="110" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="150" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="190" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="230" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="270" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="310" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="350" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="390" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="430" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="470" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="510" width="140" height="26" fill="#11161b"/>
+      <rect x="20" y="550" width="140" height="26" fill="#11161b"/>
+      <circle cx="140" cy="125" r="5" fill="#4cff66"/>
+      <circle cx="120" cy="245" r="5" fill="#ffd24a"/>
+      <circle cx="100" cy="365" r="5" fill="#4cff66"/>
+      <circle cx="140" cy="485" r="5" fill="#ff5a5a"/>
+    </g>
+  </g>
+
+  <!-- Floor reflection -->
+  <rect y="820" width="1024" height="40" fill="#212a33" opacity="0.6"/>
+  <rect y="860" width="1024" height="12" fill="#2a343f" opacity="0.5"/>
+
+  <!-- Shadow -->
+  <ellipse cx="512" cy="880" rx="240" ry="40" fill="#11151a" opacity="0.6"/>
+
+  <!-- Body -->
+  <g>
+    <rect x="312" y="590" width="400" height="280" rx="90" fill="url(#shirt)"/>
+    <path d="M392 590 L512 720 L632 590" fill="#1c3f7e" opacity="0.9"/>
+    <rect x="470" y="640" width="84" height="120" rx="18" fill="#0f2750"/>
+    <rect x="448" y="740" width="128" height="90" rx="20" fill="#15345f"/>
+    <rect x="448" y="740" width="128" height="32" fill="#0c2344"/>
+    <text x="512" y="790" font-family="Arial, sans-serif" font-size="16" fill="#c8d4e3" text-anchor="middle">
+      SOFTWARE
+    </text>
+    <text x="512" y="810" font-family="Arial, sans-serif" font-size="14" fill="#c8d4e3" text-anchor="middle">
+      ENGINEER
+    </text>
+  </g>
+
+  <!-- Head -->
+  <g>
+    <ellipse cx="512" cy="350" rx="190" ry="210" fill="#f0c3a0"/>
+    <ellipse cx="330" cy="360" rx="36" ry="52" fill="#e7b897"/>
+    <ellipse cx="694" cy="360" rx="36" ry="52" fill="#e7b897"/>
+    <ellipse cx="512" cy="240" rx="130" ry="90" fill="#f6d2b5" opacity="0.5"/>
+
+    <!-- Glasses -->
+    <rect x="390" y="315" width="110" height="70" rx="14" fill="none" stroke="#9fb0c2" stroke-width="6"/>
+    <rect x="524" y="315" width="110" height="70" rx="14" fill="none" stroke="#9fb0c2" stroke-width="6"/>
+    <rect x="500" y="345" width="24" height="12" fill="#9fb0c2"/>
+    <rect x="362" y="337" width="24" height="10" fill="#9fb0c2"/>
+    <rect x="638" y="337" width="24" height="10" fill="#9fb0c2"/>
+
+    <!-- Eyes -->
+    <circle cx="442" cy="350" r="10" fill="#2a2a2a"/>
+    <circle cx="582" cy="350" r="10" fill="#2a2a2a"/>
+    <circle cx="438" cy="346" r="3" fill="#ffffff"/>
+    <circle cx="578" cy="346" r="3" fill="#ffffff"/>
+
+    <!-- Nose -->
+    <path d="M512 360 C502 390 506 410 520 420" fill="none" stroke="#d7a989" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Smile -->
+    <path d="M440 445 C480 485 544 485 586 445" fill="none" stroke="#8a3c3c" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Mustache -->
+    <path d="M446 430 C472 420 498 420 512 430 C526 420 552 420 578 430" fill="none" stroke="#7a4b38" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Goatee -->
+    <path d="M476 456 C496 500 528 500 548 456 C540 520 484 520 476 456" fill="#7a4b38"/>
+    <rect x="502" y="500" width="20" height="28" fill="#7a4b38"/>
+
+    <!-- Chin shadow -->
+    <ellipse cx="512" cy="520" rx="90" ry="30" fill="#d3a586" opacity="0.5"/>
+  </g>
+
+  <!-- Arms -->
+  <g>
+    <path d="M312 670 C250 690 230 740 260 820 C300 840 340 820 360 780" fill="#2a5fbf"/>
+    <path d="M712 670 C774 690 794 740 764 820 C724 840 684 820 664 780" fill="#2a5fbf"/>
+  </g>
+
+  <!-- Laptop -->
+  <g>
+    <rect x="350" y="790" width="324" height="90" rx="10" fill="#2b3641"/>
+    <rect x="362" y="800" width="300" height="50" rx="6" fill="#141a20"/>
+    <circle cx="512" cy="825" r="10" fill="#4cff66"/>
+    <rect x="420" y="860" width="184" height="12" rx="6" fill="#1b222a"/>
+  </g>
+</svg>
